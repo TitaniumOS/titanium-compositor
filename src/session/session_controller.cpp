@@ -5,6 +5,7 @@
 #include "session/session_controller.h"
 
 #include <algorithm>
+#include <filesystem>
 
 #include "core/logging.h"
 #include "display/display_types.h"
@@ -77,6 +78,19 @@ void SessionController::setState(SessionState state)
 
 bool SessionController::requestLock()
 {
+    // The live medium of an installer session logs its user in without a
+    // password, and its account has no secret anyone at the keyboard
+    // knows: a lock screen would trap the session for good. live-boot
+    // mounts the medium at /run/live/medium, which an installed system
+    // never has, so only the live session is affected; the display
+    // manager's automatic login is likewise written only at live boot.
+    static const bool liveMedium = [] {
+        std::error_code error;
+        return std::filesystem::exists("/run/live/medium", error);
+    }();
+    if (liveMedium)
+        return false;
+
     // A lock asked for while an unlock is under way cancels it: the lock
     // screen comes back at once and has to be authenticated again.
     if (m_state == SessionState::Unlocking && m_unlockingFrom == SessionState::Locked) {
