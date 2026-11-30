@@ -2,20 +2,20 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SECRETS_BLUETOOTH_PAIRING_DIALOG_H_
-#define CUTEFISH_SHELL_SECRETS_BLUETOOTH_PAIRING_DIALOG_H_
+#ifndef TITANIUM_SHELL_SECRETS_BLUETOOTH_PAIRING_DIALOG_H_
+#define TITANIUM_SHELL_SECRETS_BLUETOOTH_PAIRING_DIALOG_H_
 
 #include <memory>
 #include <string>
 
 #include "shell/secrets/secret_dialog.h"
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class Label;
 class TextField;
-} // namespace cutefish::ui
+} // namespace titanium::ui
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class PairingAgent
 {
@@ -60,6 +60,6 @@ private:
     ui::Label *m_error = nullptr;
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_SECRETS_BLUETOOTH_PAIRING_DIALOG_H_
+#endif // TITANIUM_SHELL_SECRETS_BLUETOOTH_PAIRING_DIALOG_H_

@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_WALLPAPER_H_
-#define CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_WALLPAPER_H_
+#ifndef TITANIUM_SHELL_LAUNCHPAD_LAUNCHPAD_WALLPAPER_H_
+#define TITANIUM_SHELL_LAUNCHPAD_LAUNCHPAD_WALLPAPER_H_
 
 #include <memory>
 #include <optional>
@@ -15,12 +15,12 @@
 #include "ui/geometry.h"
 #include "ui/image.h"
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class Bitmap;
 class Painter;
-} // namespace cutefish::ui
+} // namespace titanium::ui
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class Wallpaper;
 
@@ -75,6 +75,6 @@ private:
     std::string m_pendingKey;
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_WALLPAPER_H_
+#endif // TITANIUM_SHELL_LAUNCHPAD_LAUNCHPAD_WALLPAPER_H_

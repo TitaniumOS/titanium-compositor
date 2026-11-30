@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_MENUBAR_MENU_BAR_WINDOW_H_
-#define CUTEFISH_SHELL_MENUBAR_MENU_BAR_WINDOW_H_
+#ifndef TITANIUM_SHELL_MENUBAR_MENU_BAR_WINDOW_H_
+#define TITANIUM_SHELL_MENUBAR_MENU_BAR_WINDOW_H_
 
 #include <functional>
 #include <memory>
@@ -18,11 +18,11 @@
 #include "shell/menubar/menu_bar_app_menus.h"
 #include "shell/menubar/menu_bar_panels.h"
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class Menu;
 }
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class ClockItem;
 class DeviceUsage;
@@ -140,6 +140,6 @@ private:
     std::shared_ptr<bool> m_alive = std::make_shared<bool>(true);
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_MENUBAR_MENU_BAR_WINDOW_H_
+#endif // TITANIUM_SHELL_MENUBAR_MENU_BAR_WINDOW_H_

@@ -24,7 +24,7 @@
 #include "ui/theme.h"
 #include "ui/window.h"
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 static constexpr int kBarHeight = 32;
 
@@ -510,4 +510,4 @@ void ControlCenter::updatePower()
                                                             : PowerDialog::Action::Logout);
 }
 
-} // namespace cutefish::shell
+} // namespace titanium::shell

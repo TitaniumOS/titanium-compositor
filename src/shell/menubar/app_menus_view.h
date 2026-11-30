@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_MENUBAR_APP_MENUS_VIEW_H_
-#define CUTEFISH_SHELL_MENUBAR_APP_MENUS_VIEW_H_
+#ifndef TITANIUM_SHELL_MENUBAR_APP_MENUS_VIEW_H_
+#define TITANIUM_SHELL_MENUBAR_APP_MENUS_VIEW_H_
 
 #include <memory>
 #include <string>
@@ -14,15 +14,15 @@
 #include "shell/menubar/menu_bar_app_menus.h"
 #include "ui/geometry.h"
 
-namespace cutefish::accounts {
+namespace titanium::accounts {
 class UserAccount;
 }
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class Menu;
 }
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class BarItem;
 class Shell;
@@ -71,6 +71,6 @@ private:
     std::vector<base::Subscription> m_subscriptions;
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_MENUBAR_APP_MENUS_VIEW_H_
+#endif // TITANIUM_SHELL_MENUBAR_APP_MENUS_VIEW_H_

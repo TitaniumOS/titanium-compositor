@@ -2,14 +2,14 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_BACKEND_SESSION_SESSION_H_
-#define CUTEFISH_BACKEND_SESSION_SESSION_H_
+#ifndef TITANIUM_BACKEND_SESSION_SESSION_H_
+#define TITANIUM_BACKEND_SESSION_SESSION_H_
 
 #include <string>
 
 #include "base/signal.h"
 
-namespace cutefish::backend {
+namespace titanium::backend {
 
 class Session
 {
@@ -38,6 +38,6 @@ public:
     base::Signal<bool> activeChanged;
 };
 
-} // namespace cutefish::backend
+} // namespace titanium::backend
 
-#endif // CUTEFISH_BACKEND_SESSION_SESSION_H_
+#endif // TITANIUM_BACKEND_SESSION_SESSION_H_

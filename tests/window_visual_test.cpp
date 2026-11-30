@@ -11,7 +11,7 @@
 #include "wm/window_manager.h"
 #include "wm/window_visual_controller.h"
 
-using namespace cutefish;
+using namespace titanium;
 using Mode = scene::WindowVisualMode;
 
 TEST(WindowVisualPolicy, ContinuousCornersExtendBeyondCircularTangency)

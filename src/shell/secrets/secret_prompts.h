@@ -2,27 +2,27 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SECRETS_SECRET_PROMPTS_H_
-#define CUTEFISH_SHELL_SECRETS_SECRET_PROMPTS_H_
+#ifndef TITANIUM_SHELL_SECRETS_SECRET_PROMPTS_H_
+#define TITANIUM_SHELL_SECRETS_SECRET_PROMPTS_H_
 
 #include <memory>
 
 #include "base/signal.h"
 #include "shell/shell.h"
 
-namespace cutefish::base::dbus {
+namespace titanium::base::dbus {
 class Connection;
 }
 
-namespace cutefish::bluez {
+namespace titanium::bluez {
 class Manager;
 }
 
-namespace cutefish::networkmanager {
+namespace titanium::networkmanager {
 class Client;
 }
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class BluetoothPairingDialog;
 class NetworkSecretAgent;
@@ -68,6 +68,6 @@ private:
     bool m_systemServices = false;
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_SECRETS_SECRET_PROMPTS_H_
+#endif // TITANIUM_SHELL_SECRETS_SECRET_PROMPTS_H_

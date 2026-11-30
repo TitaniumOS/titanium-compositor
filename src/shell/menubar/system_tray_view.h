@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_MENUBAR_SYSTEM_TRAY_VIEW_H_
-#define CUTEFISH_SHELL_MENUBAR_SYSTEM_TRAY_VIEW_H_
+#ifndef TITANIUM_SHELL_MENUBAR_SYSTEM_TRAY_VIEW_H_
+#define TITANIUM_SHELL_MENUBAR_SYSTEM_TRAY_VIEW_H_
 
 #include <functional>
 #include <map>
@@ -20,12 +20,12 @@
 #include "ui/image.h"
 #include "ui/view.h"
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class Menu;
 class ThemeIcon;
-} // namespace cutefish::ui
+} // namespace titanium::ui
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class DBusMenu;
 class MenuPopup;
@@ -137,6 +137,6 @@ private:
     bool m_iconHidden = false;
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_MENUBAR_SYSTEM_TRAY_VIEW_H_
+#endif // TITANIUM_SHELL_MENUBAR_SYSTEM_TRAY_VIEW_H_

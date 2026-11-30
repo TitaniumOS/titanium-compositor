@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SHELL_WINDOW_H_
-#define CUTEFISH_SHELL_SHELL_WINDOW_H_
+#ifndef TITANIUM_SHELL_SHELL_WINDOW_H_
+#define TITANIUM_SHELL_SHELL_WINDOW_H_
 
 #include <cstdint>
 #include <functional>
@@ -24,30 +24,30 @@
 #include "wm/window_manager.h"
 #include "wm/window_observer.h"
 
-namespace cutefish::compositor {
+namespace titanium::compositor {
 class Buffer;
 class Surface;
 }
 
-namespace cutefish::render {
+namespace titanium::render {
 class Renderer;
 }
 
-namespace cutefish::toolkit {
+namespace titanium::toolkit {
 class PanelTexture;
 }
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class EmbeddedWindow;
 class View;
-} // namespace cutefish::ui
+} // namespace titanium::ui
 
-namespace cutefish::wm {
+namespace titanium::wm {
 class ShellSurface;
 class Window;
-} // namespace cutefish::wm
+} // namespace titanium::wm
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class PanelBuffer;
 class Shell;
@@ -195,6 +195,6 @@ private:
     std::shared_ptr<bool> m_alive = std::make_shared<bool>(true);
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_SHELL_WINDOW_H_
+#endif // TITANIUM_SHELL_SHELL_WINDOW_H_

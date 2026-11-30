@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_BACKEND_DRM_DRM_OUTPUT_H_
-#define CUTEFISH_BACKEND_DRM_DRM_OUTPUT_H_
+#ifndef TITANIUM_BACKEND_DRM_DRM_OUTPUT_H_
+#define TITANIUM_BACKEND_DRM_DRM_OUTPUT_H_
 
 #include <chrono>
 #include <ctime>
@@ -36,14 +36,14 @@
 struct gbm_bo;
 struct gbm_surface;
 
-namespace cutefish::render {
+namespace titanium::render {
 
 class EglRenderer;
 class EglRenderTarget;
 class Renderer;
-} // namespace cutefish::render
+} // namespace titanium::render
 
-namespace cutefish::backend {
+namespace titanium::backend {
 
 class DrmBackend;
 class DrmCursor;
@@ -404,6 +404,6 @@ private:
     base::WeakPtrFactory<DrmOutput> m_weakFactory {this};
 };
 
-} // namespace cutefish::backend
+} // namespace titanium::backend
 
-#endif // CUTEFISH_BACKEND_DRM_DRM_OUTPUT_H_
+#endif // TITANIUM_BACKEND_DRM_DRM_OUTPUT_H_

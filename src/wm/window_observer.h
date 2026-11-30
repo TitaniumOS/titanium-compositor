@@ -2,13 +2,13 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_WM_WINDOW_OBSERVER_H_
-#define CUTEFISH_WM_WINDOW_OBSERVER_H_
+#ifndef TITANIUM_WM_WINDOW_OBSERVER_H_
+#define TITANIUM_WM_WINDOW_OBSERVER_H_
 
 #include "base/geometry.h"
 #include "wm/types.h"
 
-namespace cutefish::wm {
+namespace titanium::wm {
 
 class Window;
 
@@ -51,6 +51,6 @@ public:
     virtual void onWindowDestroying(Window* window) { }
 };
 
-} // namespace cutefish::wm
+} // namespace titanium::wm
 
-#endif // CUTEFISH_WM_WINDOW_OBSERVER_H_
+#endif // TITANIUM_WM_WINDOW_OBSERVER_H_

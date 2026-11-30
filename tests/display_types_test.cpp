@@ -9,8 +9,8 @@
 
 #include "display/display_types.h"
 
-using namespace cutefish::display;
-namespace base = cutefish::base;
+using namespace titanium::display;
+namespace base = titanium::base;
 
 namespace {
 

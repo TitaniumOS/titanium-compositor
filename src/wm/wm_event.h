@@ -5,12 +5,12 @@
 // Modelled on chromium/src/ash/wm/wm_event.h (revision
 // 7acd40ddefff49c9d36144999aafdbb674dbd07a).
 
-#ifndef CUTEFISH_WM_WM_EVENT_H_
-#define CUTEFISH_WM_WM_EVENT_H_
+#ifndef TITANIUM_WM_WM_EVENT_H_
+#define TITANIUM_WM_WM_EVENT_H_
 
 #include "base/geometry.h"
 
-namespace cutefish::wm {
+namespace titanium::wm {
 
 enum class WMEventType {
     // The request may not be granted.
@@ -58,6 +58,6 @@ private:
     base::Rect m_requestedBounds;
 };
 
-} // namespace cutefish::wm
+} // namespace titanium::wm
 
-#endif // CUTEFISH_WM_WM_EVENT_H_
+#endif // TITANIUM_WM_WM_EVENT_H_

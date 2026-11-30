@@ -15,7 +15,7 @@
 #include "shm_test_util.h"
 #include "base/region.h"
 
-using namespace cutefish;
+using namespace titanium;
 
 TEST(Damage, OldNewRemovedAndRestoredCoverage)
 {

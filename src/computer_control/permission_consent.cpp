@@ -10,13 +10,13 @@
 #include <climits>
 #include <utility>
 
-namespace cutefish::computer_control {
+namespace titanium::computer_control {
 
 namespace {
 
-const std::string serviceName = "org.cutefish.Services";
-const std::string permissionsPath = "/org/cutefish/Services/Permissions";
-const std::string permissionsInterface = "org.cutefish.Services.Permissions";
+const std::string serviceName = "org.titanium.Services";
+const std::string permissionsPath = "/org/titanium/Services/Permissions";
+const std::string permissionsInterface = "org.titanium.Services.Permissions";
 
 } // namespace
 
@@ -156,4 +156,4 @@ void PermissionConsent::prompt(const std::shared_ptr<Request> &request, const st
             owner);
 }
 
-} // namespace cutefish::computer_control
+} // namespace titanium::computer_control

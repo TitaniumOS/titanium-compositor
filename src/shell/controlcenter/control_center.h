@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_CONTROLCENTER_CONTROL_CENTER_H_
-#define CUTEFISH_SHELL_CONTROLCENTER_CONTROL_CENTER_H_
+#ifndef TITANIUM_SHELL_CONTROLCENTER_CONTROL_CENTER_H_
+#define TITANIUM_SHELL_CONTROLCENTER_CONTROL_CENTER_H_
 
 #include <array>
 #include <memory>
@@ -15,11 +15,11 @@
 #include "shell/shell.h"
 #include "shell/menubar/menu_bar_panels.h"
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class Window;
-} // namespace cutefish::ui
+} // namespace titanium::ui
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class ControlCenterPager;
 class ControlCenterView;
@@ -104,6 +104,6 @@ private:
     std::shared_ptr<bool> m_alive = std::make_shared<bool>(true);
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_CONTROLCENTER_CONTROL_CENTER_H_
+#endif // TITANIUM_SHELL_CONTROLCENTER_CONTROL_CENTER_H_

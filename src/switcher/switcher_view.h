@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SWITCHER_SWITCHER_VIEW_H_
-#define CUTEFISH_SWITCHER_SWITCHER_VIEW_H_
+#ifndef TITANIUM_SWITCHER_SWITCHER_VIEW_H_
+#define TITANIUM_SWITCHER_SWITCHER_VIEW_H_
 
 #include <chrono>
 #include <cstdint>
@@ -21,33 +21,33 @@
 #include "ui/bitmap.h"
 #include "wm/window_cycle_controller.h"
 
-namespace cutefish::render {
+namespace titanium::render {
 class Renderer;
 class Texture;
-} // namespace cutefish::render
+} // namespace titanium::render
 
-namespace cutefish::toolkit {
+namespace titanium::toolkit {
 class PanelTexture;
 }
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class EmbeddedWindow;
 }
 
-namespace cutefish::decoration {
+namespace titanium::decoration {
 class ShadowNode;
 class Theme;
-} // namespace cutefish::decoration
+} // namespace titanium::decoration
 
-namespace cutefish::scene {
+namespace titanium::scene {
 class Node;
 }
 
-namespace cutefish::wm {
+namespace titanium::wm {
 class WindowManager;
 }
 
-namespace cutefish::switcher {
+namespace titanium::switcher {
 
 class SwitcherContent;
 
@@ -127,6 +127,6 @@ private:
     base::Subscription m_windowAdded;
 };
 
-} // namespace cutefish::switcher
+} // namespace titanium::switcher
 
-#endif // CUTEFISH_SWITCHER_SWITCHER_VIEW_H_
+#endif // TITANIUM_SWITCHER_SWITCHER_VIEW_H_

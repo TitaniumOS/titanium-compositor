@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SCENE_SURFACE_NODE_H_
-#define CUTEFISH_SCENE_SURFACE_NODE_H_
+#ifndef TITANIUM_SCENE_SURFACE_NODE_H_
+#define TITANIUM_SCENE_SURFACE_NODE_H_
 
 #include <memory>
 #include <optional>
@@ -19,7 +19,7 @@
 #include "base/transform.h"
 #include "ui/path.h"
 
-namespace cutefish::scene {
+namespace titanium::scene {
 
 // Unlike TextureNode it owns its texture.
 class SurfaceNode : public Node
@@ -156,6 +156,6 @@ private:
     std::optional<base::Region> m_contentShape;
 };
 
-} // namespace cutefish::scene
+} // namespace titanium::scene
 
-#endif // CUTEFISH_SCENE_SURFACE_NODE_H_
+#endif // TITANIUM_SCENE_SURFACE_NODE_H_

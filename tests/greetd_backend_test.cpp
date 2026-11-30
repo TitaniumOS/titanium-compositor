@@ -16,8 +16,8 @@
 
 #include <gtest/gtest.h>
 
-using namespace cutefish;
-using namespace cutefish::auth;
+using namespace titanium;
+using namespace titanium::auth;
 using base::json::Value;
 
 TEST(GreetdBackendTest, CancellationAcknowledgementCannotAuthenticate)

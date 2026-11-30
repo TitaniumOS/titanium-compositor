@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_WM_WINDOW_H_
-#define CUTEFISH_WM_WINDOW_H_
+#ifndef TITANIUM_WM_WINDOW_H_
+#define TITANIUM_WM_WINDOW_H_
 
 #include <cstdint>
 #include <functional>
@@ -19,15 +19,15 @@
 #include "wm/types.h"
 #include "wm/window_frame.h"
 
-namespace cutefish::compositor {
+namespace titanium::compositor {
 class Surface;
 }
 
-namespace cutefish::scene {
+namespace titanium::scene {
 class Node;
 }
 
-namespace cutefish::wm {
+namespace titanium::wm {
 
 class WindowManager;
 class WindowObserver;
@@ -370,6 +370,6 @@ private:
     std::vector<WindowObserver *> m_observers;
 };
 
-} // namespace cutefish::wm
+} // namespace titanium::wm
 
-#endif // CUTEFISH_WM_WINDOW_H_
+#endif // TITANIUM_WM_WINDOW_H_

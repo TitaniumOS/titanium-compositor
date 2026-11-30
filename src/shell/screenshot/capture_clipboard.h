@@ -2,19 +2,19 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SCREENSHOT_CAPTURE_CLIPBOARD_H_
-#define CUTEFISH_SHELL_SCREENSHOT_CAPTURE_CLIPBOARD_H_
+#ifndef TITANIUM_SHELL_SCREENSHOT_CAPTURE_CLIPBOARD_H_
+#define TITANIUM_SHELL_SCREENSHOT_CAPTURE_CLIPBOARD_H_
 
 #include <memory>
 
 #include "base/thread_pool.h"
 #include "ui/bitmap.h"
 
-namespace cutefish::clipboard {
+namespace titanium::clipboard {
 class SelectionController;
 }
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 // The selection is offered at once and encoded on a worker; a reader that asks
 // before that waits for it.
@@ -32,6 +32,6 @@ private:
     base::Job m_encode;
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_SCREENSHOT_CAPTURE_CLIPBOARD_H_
+#endif // TITANIUM_SHELL_SCREENSHOT_CAPTURE_CLIPBOARD_H_

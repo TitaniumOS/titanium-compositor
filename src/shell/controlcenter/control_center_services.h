@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_CONTROLCENTER_CONTROL_CENTER_SERVICES_H_
-#define CUTEFISH_SHELL_CONTROLCENTER_CONTROL_CENTER_SERVICES_H_
+#ifndef TITANIUM_SHELL_CONTROLCENTER_CONTROL_CENTER_SERVICES_H_
+#define TITANIUM_SHELL_CONTROLCENTER_CONTROL_CENTER_SERVICES_H_
 
 #include <cstdint>
 #include <functional>
@@ -12,7 +12,7 @@
 
 #include "base/signal.h"
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 struct WirelessNetwork {
     enum class State {
@@ -160,6 +160,6 @@ public:
 
 std::string volumeIconName(bool hasSink, double volume);
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_CONTROLCENTER_CONTROL_CENTER_SERVICES_H_
+#endif // TITANIUM_SHELL_CONTROLCENTER_CONTROL_CENTER_SERVICES_H_

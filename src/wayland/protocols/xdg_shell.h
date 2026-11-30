@@ -5,8 +5,8 @@
 // Upstream: chromium/src/components/exo/wayland/xdg_shell.h
 // Revision: 7acd40ddefff49c9d36144999aafdbb674dbd07a
 
-#ifndef CUTEFISH_WAYLAND_PROTOCOLS_XDG_SHELL_H_
-#define CUTEFISH_WAYLAND_PROTOCOLS_XDG_SHELL_H_
+#ifndef TITANIUM_WAYLAND_PROTOCOLS_XDG_SHELL_H_
+#define TITANIUM_WAYLAND_PROTOCOLS_XDG_SHELL_H_
 
 #include <wayland-server-core.h>
 
@@ -16,20 +16,20 @@
 
 #include "base/geometry.h"
 
-namespace cutefish::compositor {
+namespace titanium::compositor {
 class Compositor;
 }
 
-namespace cutefish::input {
+namespace titanium::input {
 class Seat;
 }
 
-namespace cutefish::wm {
+namespace titanium::wm {
 class ShellSurface;
 class WindowManager;
 }
 
-namespace cutefish::wayland {
+namespace titanium::wayland {
 
 class SerialTracker;
 
@@ -92,6 +92,6 @@ ParentlessPopupResult adoptParentlessPopup(wl_resource* popupResource, wm::Shell
                                            const base::Point& anchorOffset,
                                            const std::function<bool(wm::ShellSurface*, const base::Rect&)>& adopt);
 
-} // namespace cutefish::wayland
+} // namespace titanium::wayland
 
-#endif // CUTEFISH_WAYLAND_PROTOCOLS_XDG_SHELL_H_
+#endif // TITANIUM_WAYLAND_PROTOCOLS_XDG_SHELL_H_

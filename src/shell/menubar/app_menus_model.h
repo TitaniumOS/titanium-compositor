@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_MENUBAR_APP_MENUS_MODEL_H_
-#define CUTEFISH_SHELL_MENUBAR_APP_MENUS_MODEL_H_
+#ifndef TITANIUM_SHELL_MENUBAR_APP_MENUS_MODEL_H_
+#define TITANIUM_SHELL_MENUBAR_APP_MENUS_MODEL_H_
 
 #include <cstddef>
 #include <cstdint>
@@ -16,15 +16,15 @@
 #include "base/signal.h"
 #include "base/timer.h"
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class Menu;
 }
 
-namespace cutefish::compositor {
+namespace titanium::compositor {
 class MenuModel;
 }
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class ApplicationMenu;
 class AppMenuRegistrar;
@@ -112,6 +112,6 @@ private:
     std::vector<base::Subscription> m_subscriptions;
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_MENUBAR_APP_MENUS_MODEL_H_
+#endif // TITANIUM_SHELL_MENUBAR_APP_MENUS_MODEL_H_

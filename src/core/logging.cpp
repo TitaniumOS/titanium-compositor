@@ -4,21 +4,21 @@
 
 #include "core/logging.h"
 
-namespace cutefish::core {
+namespace titanium::core {
 
 void setLoggingRules(std::string_view rules)
 {
     base::logging::setRules(rules);
 }
 
-} // namespace cutefish::core
+} // namespace titanium::core
 
-const cutefish::core::LogCategory cfWayland("cutefish.wayland");
-const cutefish::core::LogCategory cfSession("cutefish.session");
-const cutefish::core::LogCategory cfDrm("cutefish.drm");
-const cutefish::core::LogCategory cfRender("cutefish.render");
-const cutefish::core::LogCategory cfScene("cutefish.scene");
-const cutefish::core::LogCategory cfCompositor("cutefish.compositor");
-const cutefish::core::LogCategory cfInput("cutefish.input");
-const cutefish::core::LogCategory cfInputTransitions("cutefish.input.transitions");
-const cutefish::core::LogCategory cfCursorTransitions("cutefish.cursor.transitions");
+const titanium::core::LogCategory cfWayland("titanium.wayland");
+const titanium::core::LogCategory cfSession("titanium.session");
+const titanium::core::LogCategory cfDrm("titanium.drm");
+const titanium::core::LogCategory cfRender("titanium.render");
+const titanium::core::LogCategory cfScene("titanium.scene");
+const titanium::core::LogCategory cfCompositor("titanium.compositor");
+const titanium::core::LogCategory cfInput("titanium.input");
+const titanium::core::LogCategory cfInputTransitions("titanium.input.transitions");
+const titanium::core::LogCategory cfCursorTransitions("titanium.cursor.transitions");

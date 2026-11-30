@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_RENDER_DRM_SYNCOBJ_H_
-#define CUTEFISH_RENDER_DRM_SYNCOBJ_H_
+#ifndef TITANIUM_RENDER_DRM_SYNCOBJ_H_
+#define TITANIUM_RENDER_DRM_SYNCOBJ_H_
 
 #include <cstdint>
 #include <memory>
@@ -11,7 +11,7 @@
 #include "core/scoped_fd.h"
 #include "render/sync_fence.h"
 
-namespace cutefish::render {
+namespace titanium::render {
 
 class DrmSyncobj
 {
@@ -47,6 +47,6 @@ private:
     uint32_t m_handle = 0;
 };
 
-} // namespace cutefish::render
+} // namespace titanium::render
 
-#endif // CUTEFISH_RENDER_DRM_SYNCOBJ_H_
+#endif // TITANIUM_RENDER_DRM_SYNCOBJ_H_

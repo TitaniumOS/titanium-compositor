@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_INPUT_EVENT_SINK_H_
-#define CUTEFISH_INPUT_EVENT_SINK_H_
+#ifndef TITANIUM_INPUT_EVENT_SINK_H_
+#define TITANIUM_INPUT_EVENT_SINK_H_
 
 #include <cstdint>
 
@@ -11,7 +11,7 @@
 #include "input/types.h"
 #include "base/geometry.h"
 
-namespace cutefish::input {
+namespace titanium::input {
 
 class EventSink
 {
@@ -43,6 +43,6 @@ public:
     virtual void onTouchCancel(Timestamp) { }
 };
 
-} // namespace cutefish::input
+} // namespace titanium::input
 
-#endif // CUTEFISH_INPUT_EVENT_SINK_H_
+#endif // TITANIUM_INPUT_EVENT_SINK_H_

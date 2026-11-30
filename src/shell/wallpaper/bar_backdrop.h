@@ -2,16 +2,16 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_WALLPAPER_BAR_BACKDROP_H_
-#define CUTEFISH_SHELL_WALLPAPER_BAR_BACKDROP_H_
+#ifndef TITANIUM_SHELL_WALLPAPER_BAR_BACKDROP_H_
+#define TITANIUM_SHELL_WALLPAPER_BAR_BACKDROP_H_
 
 #include "ui/geometry.h"
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class Bitmap;
 }
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class BarBackdrop
 {
@@ -47,6 +47,6 @@ public:
     static bool prefersWhite(double luminance);
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_WALLPAPER_BAR_BACKDROP_H_
+#endif // TITANIUM_SHELL_WALLPAPER_BAR_BACKDROP_H_

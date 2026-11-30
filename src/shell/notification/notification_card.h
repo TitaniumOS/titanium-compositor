@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_NOTIFICATION_NOTIFICATION_CARD_H_
-#define CUTEFISH_SHELL_NOTIFICATION_NOTIFICATION_CARD_H_
+#ifndef TITANIUM_SHELL_NOTIFICATION_NOTIFICATION_CARD_H_
+#define TITANIUM_SHELL_NOTIFICATION_NOTIFICATION_CARD_H_
 
 #include <cstdint>
 #include <functional>
@@ -15,12 +15,12 @@
 #include "ui/label.h"
 #include "ui/view.h"
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class ImageView;
 class ThemeIcon;
-} // namespace cutefish::ui
+} // namespace titanium::ui
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class ClearButton;
 class Tween;
@@ -129,6 +129,6 @@ private:
 // and character references; other tags are dropped.
 std::vector<ui::Label::Span> styledTextSpans(const std::string &markup, ui::Color linkColor);
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_NOTIFICATION_NOTIFICATION_CARD_H_
+#endif // TITANIUM_SHELL_NOTIFICATION_NOTIFICATION_CARD_H_

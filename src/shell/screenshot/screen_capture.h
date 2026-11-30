@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_SCREENSHOT_SCREEN_CAPTURE_H_
-#define CUTEFISH_SHELL_SCREENSHOT_SCREEN_CAPTURE_H_
+#ifndef TITANIUM_SHELL_SCREENSHOT_SCREEN_CAPTURE_H_
+#define TITANIUM_SHELL_SCREENSHOT_SCREEN_CAPTURE_H_
 
 #include <chrono>
 #include <cstdint>
@@ -21,27 +21,27 @@
 #include "shell/shell.h"
 #include "ui/bitmap.h"
 
-namespace cutefish::base::dbus {
+namespace titanium::base::dbus {
 class Object;
 }
 
-namespace cutefish::clipboard {
+namespace titanium::clipboard {
 class SelectionController;
 }
 
-namespace cutefish::compositor {
+namespace titanium::compositor {
 class CaptureSource;
 }
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class FileChooser;
 }
 
-namespace cutefish::wm {
+namespace titanium::wm {
 class Window;
 }
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class CaptureClipboard;
 class CaptureNotifier;
@@ -234,6 +234,6 @@ private:
     std::shared_ptr<bool> m_alive = std::make_shared<bool>(true);
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_SCREENSHOT_SCREEN_CAPTURE_H_
+#endif // TITANIUM_SHELL_SCREENSHOT_SCREEN_CAPTURE_H_

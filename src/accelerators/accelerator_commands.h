@@ -5,23 +5,23 @@
 // Upstream: chromium/src/ash/accelerators/accelerator_commands.h
 // Revision: 8abbac30b9cf2fe976422c58c000c94685648b65
 
-#ifndef CUTEFISH_ACCELERATORS_ACCELERATOR_COMMANDS_H_
-#define CUTEFISH_ACCELERATORS_ACCELERATOR_COMMANDS_H_
+#ifndef TITANIUM_ACCELERATORS_ACCELERATOR_COMMANDS_H_
+#define TITANIUM_ACCELERATORS_ACCELERATOR_COMMANDS_H_
 
 #include "accelerators/accelerator_actions.h"
 
-namespace cutefish::session {
+namespace titanium::session {
 class ScreenSaverService;
 class SessionController;
-} // namespace cutefish::session
+} // namespace titanium::session
 
-namespace cutefish::wm {
+namespace titanium::wm {
 class Window;
 class WindowCycleController;
 class WindowManager;
-} // namespace cutefish::wm
+} // namespace titanium::wm
 
-namespace cutefish::accelerators {
+namespace titanium::accelerators {
 
 class AcceleratorDelegate;
 
@@ -89,6 +89,6 @@ void keyboardBrightnessDown(const CommandContext &context);
 void keyboardBrightnessUp(const CommandContext &context);
 
 } // namespace commands
-} // namespace cutefish::accelerators
+} // namespace titanium::accelerators
 
-#endif // CUTEFISH_ACCELERATORS_ACCELERATOR_COMMANDS_H_
+#endif // TITANIUM_ACCELERATORS_ACCELERATOR_COMMANDS_H_

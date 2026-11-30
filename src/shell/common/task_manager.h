@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_COMMON_TASK_MANAGER_H_
-#define CUTEFISH_SHELL_COMMON_TASK_MANAGER_H_
+#ifndef TITANIUM_SHELL_COMMON_TASK_MANAGER_H_
+#define TITANIUM_SHELL_COMMON_TASK_MANAGER_H_
 
 #include <cstdint>
 #include <functional>
@@ -16,7 +16,7 @@
 #include "shell/common/applications.h"
 #include "shell/common/process_info.h"
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class TaskWindows;
 
@@ -102,6 +102,6 @@ private:
     std::vector<base::Subscription> m_subscriptions;
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_COMMON_TASK_MANAGER_H_
+#endif // TITANIUM_SHELL_COMMON_TASK_MANAGER_H_

@@ -15,13 +15,13 @@
 #include "base/geometry.h"
 #include "ui/bitmap.h"
 
-using namespace cutefish;
+using namespace titanium;
 
 TEST(DamageGbm, RealBufferAgeMatchesCompleteFrames)
 {
-    const char *devicePath = std::getenv("CUTEFISH_TEST_DRM_DEVICE");
+    const char *devicePath = std::getenv("TITANIUM_TEST_DRM_DEVICE");
     if (!devicePath || !*devicePath)
-        GTEST_SKIP() << "Set CUTEFISH_TEST_DRM_DEVICE to an accessible DRM device";
+        GTEST_SKIP() << "Set TITANIUM_TEST_DRM_DEVICE to an accessible DRM device";
     const int fd = open(devicePath, O_RDWR | O_CLOEXEC);
     ASSERT_GE(fd, 0);
 

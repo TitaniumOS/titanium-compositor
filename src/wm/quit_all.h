@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_WM_QUIT_ALL_H_
-#define CUTEFISH_WM_QUIT_ALL_H_
+#ifndef TITANIUM_WM_QUIT_ALL_H_
+#define TITANIUM_WM_QUIT_ALL_H_
 
 #include <cstdint>
 #include <functional>
@@ -15,7 +15,7 @@
 #include "base/timer.h"
 #include "base/weak_ptr.h"
 
-namespace cutefish::wm {
+namespace titanium::wm {
 
 class Window;
 class WindowManager;
@@ -66,6 +66,6 @@ private:
     base::WeakPtrFactory<QuitAll> m_weakFactory {this};
 };
 
-} // namespace cutefish::wm
+} // namespace titanium::wm
 
-#endif // CUTEFISH_WM_QUIT_ALL_H_
+#endif // TITANIUM_WM_QUIT_ALL_H_

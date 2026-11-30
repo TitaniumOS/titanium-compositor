@@ -14,12 +14,12 @@
 #include "scene/window_animation.h"
 #include "base/geometry.h"
 
-using namespace cutefish;
-using namespace cutefish::scene;
+using namespace titanium;
+using namespace titanium::scene;
 
 namespace {
 
-using RecordingRenderer = cutefish::testsupport::FakeRenderer;
+using RecordingRenderer = titanium::testsupport::FakeRenderer;
 
 class NamedNode : public Node
 {

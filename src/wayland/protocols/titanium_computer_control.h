@@ -2,18 +2,18 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_WAYLAND_PROTOCOLS_CUTEFISH_COMPUTER_CONTROL_H_
-#define CUTEFISH_WAYLAND_PROTOCOLS_CUTEFISH_COMPUTER_CONTROL_H_
+#ifndef TITANIUM_WAYLAND_PROTOCOLS_TITANIUM_COMPUTER_CONTROL_H_
+#define TITANIUM_WAYLAND_PROTOCOLS_TITANIUM_COMPUTER_CONTROL_H_
 
 #include <functional>
 
 #include <wayland-server-core.h>
 
-namespace cutefish::computer_control {
+namespace titanium::computer_control {
 class Controller;
 }
 
-namespace cutefish::wayland {
+namespace titanium::wayland {
 
 class WaylandComputerControl
 {
@@ -37,6 +37,6 @@ private:
     wl_global *m_global = nullptr;
 };
 
-} // namespace cutefish::wayland
+} // namespace titanium::wayland
 
-#endif // CUTEFISH_WAYLAND_PROTOCOLS_CUTEFISH_COMPUTER_CONTROL_H_
+#endif // TITANIUM_WAYLAND_PROTOCOLS_TITANIUM_COMPUTER_CONTROL_H_

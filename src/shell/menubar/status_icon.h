@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_MENUBAR_STATUS_ICON_H_
-#define CUTEFISH_SHELL_MENUBAR_STATUS_ICON_H_
+#ifndef TITANIUM_SHELL_MENUBAR_STATUS_ICON_H_
+#define TITANIUM_SHELL_MENUBAR_STATUS_ICON_H_
 
 #include <functional>
 #include <optional>
@@ -12,11 +12,11 @@
 #include "shell/menubar/bar_item.h"
 #include "shell/menubar/menu_bar_panels.h"
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class RowLayout;
 }
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class Battery;
 
@@ -95,6 +95,6 @@ private:
     BarIcon *m_icon;
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_MENUBAR_STATUS_ICON_H_
+#endif // TITANIUM_SHELL_MENUBAR_STATUS_ICON_H_

@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_SEARCH_FIELD_H_
-#define CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_SEARCH_FIELD_H_
+#ifndef TITANIUM_SHELL_LAUNCHPAD_LAUNCHPAD_SEARCH_FIELD_H_
+#define TITANIUM_SHELL_LAUNCHPAD_LAUNCHPAD_SEARCH_FIELD_H_
 
 #include <functional>
 #include <string>
@@ -13,12 +13,12 @@
 #include "ui/text_field.h"
 #include "ui/view.h"
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class Icon;
 class Label;
-} // namespace cutefish::ui
+} // namespace titanium::ui
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class LaunchpadSearchField final : public ui::View
 {
@@ -65,6 +65,6 @@ private:
     LaunchpadTween m_glyphTween;
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_LAUNCHPAD_LAUNCHPAD_SEARCH_FIELD_H_
+#endif // TITANIUM_SHELL_LAUNCHPAD_LAUNCHPAD_SEARCH_FIELD_H_

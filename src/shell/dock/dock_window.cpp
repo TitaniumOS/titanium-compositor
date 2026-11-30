@@ -33,9 +33,9 @@
 #include "wm/window.h"
 #include "wm/window_manager.h"
 
-using cutefish::i18n::tr;
+using titanium::i18n::tr;
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 namespace {
 
@@ -199,7 +199,7 @@ void DockWindow::callLaunchpad(base::dbus::Connection *bus, const char *method)
 {
     if (!bus)
         return;
-    bus->send(bus->newMethodCall("org.cutefish.Launchpad", "/Launchpad", "org.cutefish.Launchpad",
+    bus->send(bus->newMethodCall("org.titanium.Launchpad", "/Launchpad", "org.titanium.Launchpad",
                                  method));
 }
 
@@ -737,4 +737,4 @@ void DockWindow::retranslate()
 }
 
 
-} // namespace cutefish::shell
+} // namespace titanium::shell

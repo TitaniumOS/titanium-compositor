@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_DOCK_MINIMIZED_WINDOWS_H_
-#define CUTEFISH_SHELL_DOCK_MINIMIZED_WINDOWS_H_
+#ifndef TITANIUM_SHELL_DOCK_MINIMIZED_WINDOWS_H_
+#define TITANIUM_SHELL_DOCK_MINIMIZED_WINDOWS_H_
 
 #include <chrono>
 #include <cstdint>
@@ -17,11 +17,11 @@
 #include "base/timer.h"
 #include "shell/common/list_model.h"
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class Bitmap;
-} // namespace cutefish::ui
+} // namespace titanium::ui
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class DockModel;
 class DockSettings;
@@ -78,6 +78,6 @@ private:
     std::vector<base::Subscription> m_subscriptions;
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_DOCK_MINIMIZED_WINDOWS_H_
+#endif // TITANIUM_SHELL_DOCK_MINIMIZED_WINDOWS_H_

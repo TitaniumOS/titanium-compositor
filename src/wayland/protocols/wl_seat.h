@@ -5,8 +5,8 @@
 // Upstream: chromium/src/components/exo/wayland/wl_seat.h
 // Revision: 7acd40ddefff49c9d36144999aafdbb674dbd07a
 
-#ifndef CUTEFISH_WAYLAND_PROTOCOLS_WL_SEAT_H_
-#define CUTEFISH_WAYLAND_PROTOCOLS_WL_SEAT_H_
+#ifndef TITANIUM_WAYLAND_PROTOCOLS_WL_SEAT_H_
+#define TITANIUM_WAYLAND_PROTOCOLS_WL_SEAT_H_
 
 #include <cstdint>
 #include <vector>
@@ -14,15 +14,15 @@
 
 #include "input/seat_observer.h"
 
-namespace cutefish::input {
+namespace titanium::input {
 class Seat;
 }
 
-namespace cutefish::input {
+namespace titanium::input {
 class Pointer;
 }
 
-namespace cutefish::wayland {
+namespace titanium::wayland {
 
 input::Pointer* pointerFromResource(wl_resource* resource);
 
@@ -53,6 +53,6 @@ WaylandSeat* waylandSeatFromResource(wl_resource* resource);
 
 wl_global* createSeatGlobal(wl_display* display, WaylandSeat* data);
 
-} // namespace cutefish::wayland
+} // namespace titanium::wayland
 
-#endif // CUTEFISH_WAYLAND_PROTOCOLS_WL_SEAT_H_
+#endif // TITANIUM_WAYLAND_PROTOCOLS_WL_SEAT_H_

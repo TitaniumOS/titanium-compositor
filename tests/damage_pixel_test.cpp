@@ -13,7 +13,7 @@
 #include "base/geometry.h"
 #include "ui/bitmap.h"
 
-using namespace cutefish;
+using namespace titanium;
 
 TEST(DamagePixels, PartialFramesMatchCompleteCaptureAcrossScaleAndRotation)
 {

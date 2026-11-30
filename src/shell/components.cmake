@@ -1,5 +1,5 @@
-find_package(CutefishClients REQUIRED COMPONENTS appearance)
-add_library(cutefish-shell-wallpaper STATIC
+find_package(TitaniumClients REQUIRED COMPONENTS appearance)
+add_library(titanium-shell-wallpaper STATIC
     src/shell/wallpaper/bar_backdrop.cpp
     src/shell/wallpaper/bar_backdrop.h
     src/shell/wallpaper/wallpaper.cpp
@@ -7,21 +7,21 @@ add_library(cutefish-shell-wallpaper STATIC
     src/shell/wallpaper/wallpaper_cache.cpp
     src/shell/wallpaper/wallpaper_cache.h
 )
-target_link_libraries(cutefish-shell-wallpaper PUBLIC cutefish-shell Cutefish::AppearanceClient)
-target_link_libraries(cutefish-compositor PRIVATE cutefish-shell-wallpaper)
+target_link_libraries(titanium-shell-wallpaper PUBLIC titanium-shell Titanium::AppearanceClient)
+target_link_libraries(titanium-compositor PRIVATE titanium-shell-wallpaper)
 
-add_library(cutefish-shell-osd STATIC
+add_library(titanium-shell-osd STATIC
     src/shell/osd/level_track.cpp
     src/shell/osd/level_track.h
     src/shell/osd/osd.cpp
     src/shell/osd/osd.h
     src/shell/osd/osd_levels.cpp
 )
-target_link_libraries(cutefish-shell-osd PUBLIC cutefish-shell cutefish-shell-menubar
-    Cutefish::AudioClient)
-target_link_libraries(cutefish-compositor PRIVATE cutefish-shell-osd)
+target_link_libraries(titanium-shell-osd PUBLIC titanium-shell titanium-shell-menubar
+    Titanium::AudioClient)
+target_link_libraries(titanium-compositor PRIVATE titanium-shell-osd)
 
-add_library(cutefish-shell-dock-view STATIC
+add_library(titanium-shell-dock-view STATIC
     src/shell/dock/dock_icon.cpp
     src/shell/dock/dock_icon.h
     src/shell/dock/dock_magnification.cpp
@@ -36,25 +36,25 @@ add_library(cutefish-shell-dock-view STATIC
     src/shell/dock/dock_window_interaction.cpp
     src/shell/dock/dock_window_layout.cpp
 )
-target_link_libraries(cutefish-shell-dock-view PUBLIC cutefish-shell cutefish-shell-dock)
-target_link_libraries(cutefish-compositor PRIVATE cutefish-shell-dock-view)
+target_link_libraries(titanium-shell-dock-view PUBLIC titanium-shell titanium-shell-dock)
+target_link_libraries(titanium-compositor PRIVATE titanium-shell-dock-view)
 
-add_library(cutefish-shell-clipboard-view STATIC
+add_library(titanium-shell-clipboard-view STATIC
     src/shell/clipboard/clipboard_picker.cpp
     src/shell/clipboard/clipboard_picker.h
     src/shell/clipboard/clipboard_picker_view.cpp
     src/shell/clipboard/clipboard_picker_view.h
 )
-target_link_libraries(cutefish-shell-clipboard-view PUBLIC cutefish-shell cutefish-shell-clipboard)
-target_link_libraries(cutefish-compositor PRIVATE cutefish-shell-clipboard-view)
+target_link_libraries(titanium-shell-clipboard-view PUBLIC titanium-shell titanium-shell-clipboard)
+target_link_libraries(titanium-compositor PRIVATE titanium-shell-clipboard-view)
 
-add_library(cutefish-shell-notresponding STATIC
+add_library(titanium-shell-notresponding STATIC
     src/shell/notresponding/not_responding_sheets.cpp
     src/shell/notresponding/not_responding_sheets.h
 )
-target_link_libraries(cutefish-shell-notresponding PUBLIC cutefish-shell)
-target_link_libraries(cutefish-compositor PRIVATE cutefish-shell-notresponding)
-add_library(cutefish-shell-screenshot STATIC
+target_link_libraries(titanium-shell-notresponding PUBLIC titanium-shell)
+target_link_libraries(titanium-compositor PRIVATE titanium-shell-notresponding)
+add_library(titanium-shell-screenshot STATIC
     src/shell/screenshot/capture_clipboard.cpp
     src/shell/screenshot/capture_clipboard.h
     src/shell/screenshot/capture_notifier.cpp
@@ -72,11 +72,11 @@ add_library(cutefish-shell-screenshot STATIC
     src/shell/screenshot/screen_recording.cpp
     src/shell/screenshot/screen_recording.h
 )
-target_link_libraries(cutefish-shell-screenshot PUBLIC cutefish-shell cutefish-shell-common
-    cutefish-wayland cutefish-wayland-private-shell Cutefish::AudioClient)
-target_link_libraries(cutefish-compositor PRIVATE cutefish-shell-screenshot)
-find_package(CutefishClients REQUIRED COMPONENTS networkmanager bluez)
-add_library(cutefish-shell-secrets STATIC
+target_link_libraries(titanium-shell-screenshot PUBLIC titanium-shell titanium-shell-common
+    titanium-wayland titanium-wayland-private-shell Titanium::AudioClient)
+target_link_libraries(titanium-compositor PRIVATE titanium-shell-screenshot)
+find_package(TitaniumClients REQUIRED COMPONENTS networkmanager bluez)
+add_library(titanium-shell-secrets STATIC
     src/shell/secrets/bluetooth_pairing_dialog.cpp
     src/shell/secrets/bluetooth_pairing_dialog.h
     src/shell/secrets/network_dialogs.cpp
@@ -92,10 +92,10 @@ add_library(cutefish-shell-secrets STATIC
     src/shell/secrets/vpn_secret_fields.cpp
     src/shell/secrets/vpn_secret_fields.h
 )
-target_link_libraries(cutefish-shell-secrets PUBLIC cutefish-shell
-    Cutefish::NetworkManagerClient Cutefish::BluezClient)
-target_link_libraries(cutefish-compositor PRIVATE cutefish-shell-secrets)
-add_library(cutefish-shell-notification-view STATIC
+target_link_libraries(titanium-shell-secrets PUBLIC titanium-shell
+    Titanium::NetworkManagerClient Titanium::BluezClient)
+target_link_libraries(titanium-compositor PRIVATE titanium-shell-secrets)
+add_library(titanium-shell-notification-view STATIC
     src/shell/notification/notification_card.cpp
     src/shell/notification/notification_card.h
     src/shell/notification/notification_centre.cpp
@@ -109,9 +109,9 @@ add_library(cutefish-shell-notification-view STATIC
     src/shell/notification/notification_ui.cpp
     src/shell/notification/notification_ui.h
 )
-target_link_libraries(cutefish-shell-notification-view PUBLIC cutefish-shell cutefish-shell-notification)
-target_link_libraries(cutefish-compositor PRIVATE cutefish-shell-notification-view)
-add_library(cutefish-shell-launchpad-view STATIC
+target_link_libraries(titanium-shell-notification-view PUBLIC titanium-shell titanium-shell-notification)
+target_link_libraries(titanium-compositor PRIVATE titanium-shell-notification-view)
+add_library(titanium-shell-launchpad-view STATIC
     src/shell/launchpad/launchpad_cell.cpp
     src/shell/launchpad/launchpad_cell.h
     src/shell/launchpad/launchpad_folder_view.cpp
@@ -130,11 +130,11 @@ add_library(cutefish-shell-launchpad-view STATIC
     src/shell/launchpad/launchpad_window.cpp
     src/shell/launchpad/launchpad_window.h
 )
-target_link_libraries(cutefish-shell-launchpad-view PUBLIC cutefish-shell cutefish-shell-launchpad
-    cutefish-shell-wallpaper)
-target_link_libraries(cutefish-compositor PRIVATE cutefish-shell-launchpad-view)
-find_package(CutefishClients REQUIRED COMPONENTS networkmanager bluez audio)
-add_library(cutefish-shell-controlcenter STATIC
+target_link_libraries(titanium-shell-launchpad-view PUBLIC titanium-shell titanium-shell-launchpad
+    titanium-shell-wallpaper)
+target_link_libraries(titanium-compositor PRIVATE titanium-shell-launchpad-view)
+find_package(TitaniumClients REQUIRED COMPONENTS networkmanager bluez audio)
+add_library(titanium-shell-controlcenter STATIC
     src/shell/controlcenter/control_center.cpp
     src/shell/controlcenter/control_center.h
     src/shell/controlcenter/control_center_services.h
@@ -154,20 +154,20 @@ add_library(cutefish-shell-controlcenter STATIC
     src/shell/controlcenter/tiles.h
     src/shell/menubar/menu_bar_panels.h
 )
-target_link_libraries(cutefish-shell-controlcenter PUBLIC cutefish-shell cutefish-shell-osd
-    cutefish-shell-menubar cutefish-shell-notification Cutefish::NetworkManagerClient
-    Cutefish::BluezClient Cutefish::AudioClient)
-target_link_libraries(cutefish-compositor PRIVATE cutefish-shell-controlcenter)
-add_library(cutefish-shell-bar-items STATIC
+target_link_libraries(titanium-shell-controlcenter PUBLIC titanium-shell titanium-shell-osd
+    titanium-shell-menubar titanium-shell-notification Titanium::NetworkManagerClient
+    Titanium::BluezClient Titanium::AudioClient)
+target_link_libraries(titanium-compositor PRIVATE titanium-shell-controlcenter)
+add_library(titanium-shell-bar-items STATIC
     src/shell/menubar/bar_item.cpp
     src/shell/menubar/bar_item.h
     src/shell/menubar/menu_bar_panels.h
     src/shell/menubar/status_icon.cpp
     src/shell/menubar/status_icon.h
 )
-target_link_libraries(cutefish-shell-bar-items PUBLIC cutefish-shell cutefish-shell-menubar)
-find_package(CutefishClients REQUIRED COMPONENTS appearance)
-add_library(cutefish-shell-menubar-view STATIC
+target_link_libraries(titanium-shell-bar-items PUBLIC titanium-shell titanium-shell-menubar)
+find_package(TitaniumClients REQUIRED COMPONENTS appearance)
+add_library(titanium-shell-menubar-view STATIC
     src/shell/menubar/menu_popup.cpp
     src/shell/menubar/menu_popup.h
     src/shell/menubar/device_usage.cpp
@@ -183,7 +183,7 @@ add_library(cutefish-shell-menubar-view STATIC
     src/shell/menubar/system_tray_view.cpp
     src/shell/menubar/system_tray_view.h
 )
-target_link_libraries(cutefish-shell-menubar-view PUBLIC cutefish-shell cutefish-shell-bar-items
-    cutefish-shell-menubar cutefish-shell-wallpaper Cutefish::AudioClient)
-target_link_libraries(cutefish-compositor PRIVATE cutefish-shell-menubar-view)
+target_link_libraries(titanium-shell-menubar-view PUBLIC titanium-shell titanium-shell-bar-items
+    titanium-shell-menubar titanium-shell-wallpaper Titanium::AudioClient)
+target_link_libraries(titanium-compositor PRIVATE titanium-shell-menubar-view)
 include(src/shell/menubar/app_menus.cmake)

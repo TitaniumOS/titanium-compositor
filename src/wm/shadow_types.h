@@ -6,10 +6,10 @@
 // Upstream: chromium/src/ui/wm/core/shadow_types.{h,cc}
 // Revision: 7acd40ddefff49c9d36144999aafdbb674dbd07a
 
-#ifndef CUTEFISH_WM_SHADOW_TYPES_H_
-#define CUTEFISH_WM_SHADOW_TYPES_H_
+#ifndef TITANIUM_WM_SHADOW_TYPES_H_
+#define TITANIUM_WM_SHADOW_TYPES_H_
 
-namespace cutefish::wm {
+namespace titanium::wm {
 
 enum class ShadowElevation {
     None,
@@ -22,6 +22,6 @@ enum class ShadowElevation {
 
 const char *toString(ShadowElevation elevation);
 
-} // namespace cutefish::wm
+} // namespace titanium::wm
 
-#endif // CUTEFISH_WM_SHADOW_TYPES_H_
+#endif // TITANIUM_WM_SHADOW_TYPES_H_

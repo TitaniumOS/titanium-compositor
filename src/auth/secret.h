@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_AUTH_SECRET_H
-#define CUTEFISH_AUTH_SECRET_H
+#ifndef TITANIUM_AUTH_SECRET_H
+#define TITANIUM_AUTH_SECRET_H
 
 #include <cstring>
 #include <string>
@@ -11,7 +11,7 @@
 #include <utility>
 #include <vector>
 
-namespace cutefish::auth {
+namespace titanium::auth {
 
 inline void wipeString(std::string &secret)
 {
@@ -77,6 +77,6 @@ private:
     std::vector<char> m_data;
 };
 
-} // namespace cutefish::auth
+} // namespace titanium::auth
 
-#endif // CUTEFISH_AUTH_SECRET_H
+#endif // TITANIUM_AUTH_SECRET_H

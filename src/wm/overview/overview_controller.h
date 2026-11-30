@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_WM_OVERVIEW_OVERVIEW_CONTROLLER_H_
-#define CUTEFISH_WM_OVERVIEW_OVERVIEW_CONTROLLER_H_
+#ifndef TITANIUM_WM_OVERVIEW_OVERVIEW_CONTROLLER_H_
+#define TITANIUM_WM_OVERVIEW_OVERVIEW_CONTROLLER_H_
 
 #include <optional>
 #include <set>
@@ -17,7 +17,7 @@
 #include "wm/activation.h"
 #include "wm/desks/desks_controller.h"
 
-namespace cutefish::wm {
+namespace titanium::wm {
 
 class Desk;
 class Window;
@@ -212,6 +212,6 @@ private:
     base::Subscription m_outputsChanged;
 };
 
-} // namespace cutefish::wm
+} // namespace titanium::wm
 
-#endif // CUTEFISH_WM_OVERVIEW_OVERVIEW_CONTROLLER_H_
+#endif // TITANIUM_WM_OVERVIEW_OVERVIEW_CONTROLLER_H_

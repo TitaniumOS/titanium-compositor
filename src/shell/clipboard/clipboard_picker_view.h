@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_CLIPBOARD_CLIPBOARD_PICKER_VIEW_H_
-#define CUTEFISH_SHELL_CLIPBOARD_CLIPBOARD_PICKER_VIEW_H_
+#ifndef TITANIUM_SHELL_CLIPBOARD_CLIPBOARD_PICKER_VIEW_H_
+#define TITANIUM_SHELL_CLIPBOARD_CLIPBOARD_PICKER_VIEW_H_
 
 #include <functional>
 #include <map>
@@ -17,14 +17,14 @@
 #include "ui/text_field.h"
 #include "ui/view.h"
 
-namespace cutefish::ui {
+namespace titanium::ui {
 class Button;
 class ImageView;
 class Label;
 class ListView;
-} // namespace cutefish::ui
+} // namespace titanium::ui
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class ClipboardHistory;
 
@@ -112,6 +112,6 @@ private:
     std::vector<base::Subscription> m_subscriptions;
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_CLIPBOARD_CLIPBOARD_PICKER_VIEW_H_
+#endif // TITANIUM_SHELL_CLIPBOARD_CLIPBOARD_PICKER_VIEW_H_

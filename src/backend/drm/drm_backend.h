@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_BACKEND_DRM_DRM_BACKEND_H_
-#define CUTEFISH_BACKEND_DRM_DRM_BACKEND_H_
+#ifndef TITANIUM_BACKEND_DRM_DRM_BACKEND_H_
+#define TITANIUM_BACKEND_DRM_DRM_BACKEND_H_
 
 #include "backend/drm/drm_output.h"
 #include "base/signal.h"
@@ -15,11 +15,11 @@
 
 struct gbm_device;
 
-namespace cutefish::render {
+namespace titanium::render {
 class EglRenderer;
 }
 
-namespace cutefish::backend {
+namespace titanium::backend {
 
 class AmdgpuBoost;
 class DrmDevice;
@@ -138,6 +138,6 @@ private:
     std::vector<std::unique_ptr<DrmOutput::FlipEvent>> m_retiredEvents;
 };
 
-} // namespace cutefish::backend
+} // namespace titanium::backend
 
-#endif // CUTEFISH_BACKEND_DRM_DRM_BACKEND_H_
+#endif // TITANIUM_BACKEND_DRM_DRM_BACKEND_H_

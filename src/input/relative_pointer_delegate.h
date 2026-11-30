@@ -5,14 +5,14 @@
 // Upstream: chromium/src/components/exo/relative_pointer_delegate.h
 // Revision: 7acd40ddefff49c9d36144999aafdbb674dbd07a
 
-#ifndef CUTEFISH_INPUT_RELATIVE_POINTER_DELEGATE_H_
-#define CUTEFISH_INPUT_RELATIVE_POINTER_DELEGATE_H_
+#ifndef TITANIUM_INPUT_RELATIVE_POINTER_DELEGATE_H_
+#define TITANIUM_INPUT_RELATIVE_POINTER_DELEGATE_H_
 
 
 #include "input/types.h"
 #include "base/geometry.h"
 
-namespace cutefish::input {
+namespace titanium::input {
 
 class Pointer;
 
@@ -39,6 +39,6 @@ protected:
     virtual ~RelativePointerDelegate() = default;
 };
 
-} // namespace cutefish::input
+} // namespace titanium::input
 
-#endif // CUTEFISH_INPUT_RELATIVE_POINTER_DELEGATE_H_
+#endif // TITANIUM_INPUT_RELATIVE_POINTER_DELEGATE_H_

@@ -2,14 +2,14 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_CONTROLCENTER_POWER_DIALOG_H_
-#define CUTEFISH_SHELL_CONTROLCENTER_POWER_DIALOG_H_
+#ifndef TITANIUM_SHELL_CONTROLCENTER_POWER_DIALOG_H_
+#define TITANIUM_SHELL_CONTROLCENTER_POWER_DIALOG_H_
 
 #include <functional>
 #include <memory>
 #include <string>
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class Shell;
 class ShellWindow;
@@ -56,6 +56,6 @@ private:
     Action m_action = Action::Logout;
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_CONTROLCENTER_POWER_DIALOG_H_
+#endif // TITANIUM_SHELL_CONTROLCENTER_POWER_DIALOG_H_

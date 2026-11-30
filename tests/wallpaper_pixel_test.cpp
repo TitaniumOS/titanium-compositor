@@ -15,8 +15,8 @@
 #include "scene/wallpaper_node.h"
 #include "base/geometry.h"
 
-using namespace cutefish;
-using namespace cutefish::render;
+using namespace titanium;
+using namespace titanium::render;
 
 namespace {
 

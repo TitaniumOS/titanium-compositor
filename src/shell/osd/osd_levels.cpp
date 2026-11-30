@@ -4,13 +4,13 @@
 
 #include <memory>
 
-#include "cutefish/audio/audio_model.h"
-#include "cutefish/audio/audio_object.h"
-#include "cutefish/audio/backend.h"
+#include "titanium/audio/audio_model.h"
+#include "titanium/audio/audio_object.h"
+#include "titanium/audio/backend.h"
 #include "shell/osd/osd.h"
 #include "shell/menubar/brightness.h"
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 namespace {
 
@@ -88,4 +88,4 @@ std::unique_ptr<OsdLevels> createSessionOsdLevels(base::dbus::Connection *sessio
     return std::make_unique<SessionOsdLevels>(sessionBus);
 }
 
-} // namespace cutefish::shell
+} // namespace titanium::shell

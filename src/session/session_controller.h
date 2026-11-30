@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SESSION_SESSION_CONTROLLER_H_
-#define CUTEFISH_SESSION_SESSION_CONTROLLER_H_
+#ifndef TITANIUM_SESSION_SESSION_CONTROLLER_H_
+#define TITANIUM_SESSION_SESSION_CONTROLLER_H_
 
 #include <set>
 #include <string>
@@ -14,19 +14,19 @@
 #include "session/secure_container.h"
 #include "session/session_state.h"
 
-namespace cutefish::compositor {
+namespace titanium::compositor {
 class Surface;
 }
 
-namespace cutefish::display {
+namespace titanium::display {
 struct AppliedConfiguration;
 }
 
-namespace cutefish::scene {
+namespace titanium::scene {
 class Node;
 }
 
-namespace cutefish::session {
+namespace titanium::session {
 
 class SecureContainer;
 
@@ -98,6 +98,6 @@ private:
     SessionState m_unlockingFrom = SessionState::Locked;
 };
 
-} // namespace cutefish::session
+} // namespace titanium::session
 
-#endif // CUTEFISH_SESSION_SESSION_CONTROLLER_H_
+#endif // TITANIUM_SESSION_SESSION_CONTROLLER_H_

@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SHELL_MENUBAR_MENU_BAR_H_
-#define CUTEFISH_SHELL_MENUBAR_MENU_BAR_H_
+#ifndef TITANIUM_SHELL_MENUBAR_MENU_BAR_H_
+#define TITANIUM_SHELL_MENUBAR_MENU_BAR_H_
 
 #include <array>
 #include <memory>
@@ -22,15 +22,15 @@
 #include "shell/menubar/status_notifier_watcher.h"
 #include "shell/menubar/system_tray_model.h"
 
-namespace cutefish::powerprofiles {
+namespace titanium::powerprofiles {
 class PowerProfiles;
-} // namespace cutefish::powerprofiles
+} // namespace titanium::powerprofiles
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 class TaskManager;
 
-// Exports org.cutefish.MenuBar at /MenuBar.
+// Exports org.titanium.MenuBar at /MenuBar.
 class MenuBar
 {
 public:
@@ -105,6 +105,6 @@ private:
     std::string m_timeFormat;
 };
 
-} // namespace cutefish::shell
+} // namespace titanium::shell
 
-#endif // CUTEFISH_SHELL_MENUBAR_MENU_BAR_H_
+#endif // TITANIUM_SHELL_MENUBAR_MENU_BAR_H_

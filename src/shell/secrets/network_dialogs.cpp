@@ -15,10 +15,10 @@
 #include "ui/dialog_window.h"
 #include "ui/text_field.h"
 
-using cutefish::i18n::format;
-using cutefish::i18n::tr;
+using titanium::i18n::format;
+using titanium::i18n::tr;
 
-namespace cutefish::shell {
+namespace titanium::shell {
 
 static bool printable(const std::string &text)
 {
@@ -270,4 +270,4 @@ void VpnPasswordDialog::requestChanged()
     open();
 }
 
-} // namespace cutefish::shell
+} // namespace titanium::shell

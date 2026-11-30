@@ -1,17 +1,17 @@
-#ifndef CUTEFISH_WAYLAND_PROTOCOLS_DMABUF_SCANOUT_POLICY_H_
-#define CUTEFISH_WAYLAND_PROTOCOLS_DMABUF_SCANOUT_POLICY_H_
+#ifndef TITANIUM_WAYLAND_PROTOCOLS_DMABUF_SCANOUT_POLICY_H_
+#define TITANIUM_WAYLAND_PROTOCOLS_DMABUF_SCANOUT_POLICY_H_
 
 #include <set>
 
 #include "base/signal.h"
 #include "wm/window_observer.h"
 
-namespace cutefish::wm {
+namespace titanium::wm {
 class Window;
 class WindowManager;
 }
 
-namespace cutefish::wayland {
+namespace titanium::wayland {
 
 class DmaBufFeedbackManager;
 
@@ -36,6 +36,6 @@ private:
     base::Subscription m_windowRemoved;
 };
 
-} // namespace cutefish::wayland
+} // namespace titanium::wayland
 
-#endif // CUTEFISH_WAYLAND_PROTOCOLS_DMABUF_SCANOUT_POLICY_H_
+#endif // TITANIUM_WAYLAND_PROTOCOLS_DMABUF_SCANOUT_POLICY_H_

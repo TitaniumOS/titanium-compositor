@@ -16,19 +16,19 @@
 #include "base/timer.h"
 #include "surface_association.h"
 
-namespace cutefish::base {
+namespace titanium::base {
 class EventLoop;
 }
 
-namespace cutefish::wayland {
+namespace titanium::wayland {
 class PrivilegedClients;
 }
 
-namespace cutefish::wm {
+namespace titanium::wm {
 class WindowManager;
 }
 
-namespace cutefish::xwayland {
+namespace titanium::xwayland {
 
 class XwaylandKeyboardGrab;
 class XwaylandShell;
@@ -149,4 +149,4 @@ private:
     bool m_ready = false, m_stopping = false, m_xwmReady = false, m_published = false;
 };
 
-} // namespace cutefish::xwayland
+} // namespace titanium::xwayland

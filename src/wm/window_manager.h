@@ -2,8 +2,8 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_WM_WINDOW_MANAGER_H_
-#define CUTEFISH_WM_WINDOW_MANAGER_H_
+#ifndef TITANIUM_WM_WINDOW_MANAGER_H_
+#define TITANIUM_WM_WINDOW_MANAGER_H_
 
 #include <chrono>
 #include <cstdint>
@@ -31,25 +31,25 @@
 #include "wm/window_modality_controller.h"
 #include "wm/work_area.h"
 
-namespace cutefish::compositor {
+namespace titanium::compositor {
 class Compositor;
 class Surface;
-} // namespace cutefish::compositor
+} // namespace titanium::compositor
 
-namespace cutefish::input {
+namespace titanium::input {
 class Seat;
 class SessionGate;
-} // namespace cutefish::input
+} // namespace titanium::input
 
-namespace cutefish::display {
+namespace titanium::display {
 class DisplayManager;
 }
 
-namespace cutefish::scene {
+namespace titanium::scene {
 class Node;
 }
 
-namespace cutefish::wm {
+namespace titanium::wm {
 
 class DesksController;
 class MruWindowTracker;
@@ -440,6 +440,6 @@ private:
     base::WeakPtrFactory<WindowManager> m_weakFactory {this};
 };
 
-} // namespace cutefish::wm
+} // namespace titanium::wm
 
-#endif // CUTEFISH_WM_WINDOW_MANAGER_H_
+#endif // TITANIUM_WM_WINDOW_MANAGER_H_

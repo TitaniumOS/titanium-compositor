@@ -2,13 +2,13 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-#ifndef CUTEFISH_SCENE_FINGER_TRACK_H_
-#define CUTEFISH_SCENE_FINGER_TRACK_H_
+#ifndef TITANIUM_SCENE_FINGER_TRACK_H_
+#define TITANIUM_SCENE_FINGER_TRACK_H_
 
 #include <deque>
 #include <optional>
 
-namespace cutefish::scene::motion {
+namespace titanium::scene::motion {
 
 // Positions are in the caller's unit; velocities are that unit per second.
 class FingerTrack
@@ -55,6 +55,6 @@ private:
     std::deque<Sample> m_samples;
 };
 
-} // namespace cutefish::scene::motion
+} // namespace titanium::scene::motion
 
-#endif // CUTEFISH_SCENE_FINGER_TRACK_H_
+#endif // TITANIUM_SCENE_FINGER_TRACK_H_
