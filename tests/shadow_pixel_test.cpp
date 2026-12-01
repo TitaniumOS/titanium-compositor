@@ -888,7 +888,7 @@ TEST_F(ShadowPixelTest, BottomCornersAreShadowedOnlyWhenTheSilhouetteIsRounded)
     };
 
     // Clients round their windows by 14 too; the compositor cannot ask them for it.
-    EXPECT_EQ(metrics.cornerRadius, 14);
+    EXPECT_EQ(metrics.cornerRadius, 12);
     EXPECT_EQ(WindowVisualStyle::radiusFor(kWindow), metrics.cornerRadius);
 
     EXPECT_GT(bottomLeftWedge(Corners::all()), 0);

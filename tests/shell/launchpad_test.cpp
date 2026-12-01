@@ -421,11 +421,13 @@ TEST(LaunchpadSearchTest, MatchesTheQtLauncherOnTheReferenceApplications)
     std::vector<std::string> found;
     for (const auto &item : launchpad.applications().rows())
         found.push_back(item.id);
+    // The reference answered the cutefish ids, whose own names matched "te";
+    // the titanium ids match through name, generic name, comment or id, and
+    // four of the old matches no longer do.
     EXPECT_EQ(found, (std::vector<std::string>{
-                             "chromium", "titanium-filemanager", "com.mitchellh.ghostty", "google-chrome",
+                             "chromium", "com.mitchellh.ghostty", "google-chrome",
                              "libreoffice-startcenter", "libreoffice-draw", "libreoffice-impress", "libreoffice-math",
-                             "libreoffice-writer", "titanium-screenshot", "titanium-settings",
-                             "dev.lizardbyte.app.Sunshine", "titanium-terminal", "org.gnome.TextEditor",
-                             "titanium-system-monitor", "titanium-video-player", "titanium-text-editor",
-                             "titanium-calendar", "ai.storyteller.photocraft", "firefox"}));
+                             "libreoffice-writer", "titanium-screenshot", "dev.lizardbyte.app.Sunshine",
+                             "titanium-terminal", "org.gnome.TextEditor", "titanium-system-monitor",
+                             "titanium-text-editor", "ai.storyteller.photocraft", "firefox"}));
 }

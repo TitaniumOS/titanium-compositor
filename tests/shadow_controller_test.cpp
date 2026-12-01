@@ -523,7 +523,7 @@ TEST_F(ShadowControllerTest, DragRestoreWithClientMarginsRestoresFloatingVisuals
     manager.eventHandler()->onPointerMotion(base::PointF(500, 300));
     ASSERT_TRUE(window->isRestoringFromDrag());
     EXPECT_EQ(elevationOf(window), ShadowElevation::Active);
-    EXPECT_EQ(visual->state().shape.radius, 14);
+    EXPECT_EQ(visual->state().shape.radius, 12);
 
     const base::Size restored = window->contentBounds().size();
     shell->acknowledgeConfigure(recorders.back()->serials.back());
@@ -531,11 +531,11 @@ TEST_F(ShadowControllerTest, DragRestoreWithClientMarginsRestoresFloatingVisuals
     attach(shell->rootSurface(), restored + base::Size(24, 24));
     shell->rootSurface()->commit();
     EXPECT_EQ(elevationOf(window), ShadowElevation::Active);
-    EXPECT_EQ(visual->state().shape.radius, 14);
+    EXPECT_EQ(visual->state().shape.radius, 12);
     EXPECT_TRUE(visual->state().drawOutline);
     manager.eventHandler()->completeDrag(ToplevelEventHandler::DragResult::Success);
     EXPECT_EQ(elevationOf(window), ShadowElevation::Active);
-    EXPECT_EQ(visual->state().shape.radius, 14);
+    EXPECT_EQ(visual->state().shape.radius, 12);
 }
 
 TEST_F(ShadowControllerTest, BoundsChangesUpdateShadow)

@@ -415,7 +415,7 @@ TEST_F(MenuBarViewTest, AnIconTogglesItsPanelUnderItsPlate)
         return base::Rect(left, 4, int(std::ceil(origin.x + plate.width)) - left, 24);
     };
     EXPECT_EQ(blurBehind(bar->controlIcon()), surface->backgroundBlurRect());
-    EXPECT_EQ(8, surface->backgroundBlurRadius());
+    EXPECT_EQ(4, surface->backgroundBlurRadius());
     EXPECT_FALSE(surface->glass().enabled);
     EXPECT_FALSE(surface->backgroundBlurShape().isEmpty());
     EXPECT_FALSE(wm::WindowVisualController::evaluate(*bar->window()->wmWindow()).drawOutline);

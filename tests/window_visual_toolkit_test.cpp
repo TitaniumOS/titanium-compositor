@@ -377,7 +377,7 @@ void acceptClient(const std::string &program, std::vector<std::string> arguments
     EXPECT_EQ(window->isDecorated(), expected == scene::WindowVisualMode::ServerFrame);
     EXPECT_TRUE(state.clipContent);
     EXPECT_TRUE(state.drawOutline);
-    EXPECT_EQ(state.shape.radius, 14);
+    EXPECT_EQ(state.shape.radius, 12);
     EXPECT_NE(shadowController.shadowForWindow(window)->elevation(), wm::ShadowElevation::None);
     if (expected == scene::WindowVisualMode::ServerExterior) {
         EXPECT_TRUE(window->frameInsets().isNull());

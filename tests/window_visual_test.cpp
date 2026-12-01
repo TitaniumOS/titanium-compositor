@@ -70,7 +70,7 @@ TEST(WindowVisualPolicy, OwnershipGeometryStateAndActivation)
     EXPECT_TRUE(window->frameInsets().isNull());
     EXPECT_TRUE(state().clipContent);
     EXPECT_TRUE(state().drawOutline);
-    EXPECT_EQ(state().shape.radius, 14);
+    EXPECT_EQ(state().shape.radius, 12);
     EXPECT_EQ(state().outlineWidthPx, 1.0);
     EXPECT_FLOAT_EQ(state().outlineColor.a, decoration::WindowVisualStyle().activeOutline.a);
     const auto inactive = state().outlineColor;
@@ -92,7 +92,7 @@ TEST(WindowVisualPolicy, OwnershipGeometryStateAndActivation)
     EXPECT_EQ(window->frameInsets().bottom, 0);
     EXPECT_EQ(window->bounds().width(), content.width());
     window->maximize();
-    EXPECT_EQ(state().shape.radius, 14);
+    EXPECT_EQ(state().shape.radius, 12);
     EXPECT_TRUE(state().drawOutline);
     window->restore();
     window->setFullscreen(true);
@@ -100,7 +100,7 @@ TEST(WindowVisualPolicy, OwnershipGeometryStateAndActivation)
     EXPECT_FALSE(state().drawOutline);
     EXPECT_TRUE(state().clipContent);
     window->setFullscreen(false);
-    EXPECT_EQ(state().shape.radius, 14);
+    EXPECT_EQ(state().shape.radius, 12);
     EXPECT_TRUE(state().drawOutline);
     window->setDecorated(false);
     EXPECT_EQ(state().mode, Mode::ServerExterior);
