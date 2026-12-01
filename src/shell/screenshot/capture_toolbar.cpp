@@ -132,7 +132,8 @@ ui::SizeF ToolbarButton::sizeHint() const
 
 ui::Color ToolbarButton::contentColor() const
 {
-    return m_accent ? ui::Color {255, 255, 255, 255} : ui::Theme::current().text;
+    // On the accent plate, the accent's own readable ink.
+    return m_accent ? ui::Theme::current().highlightedText : ui::Theme::current().text;
 }
 
 void ToolbarButton::pointerEnter()

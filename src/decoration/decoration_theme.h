@@ -153,7 +153,7 @@ private:
     Metrics m_metrics;
     TextRenderer m_textRenderer;
     bool m_darkMode = false;
-    int m_accentColor = 0;
+    int m_accentColor = 7; // Titanium Silver, the default accent.
     bool m_reduceTransparency = false;
     bool m_coloredWindowControls = false;
     std::vector<ThemeObserver *> m_observers;

@@ -11,7 +11,7 @@ namespace titanium::decoration {
 
 namespace {
 
-constexpr int kRadius = 14; // Logical pixels, all four corners.
+constexpr int kRadius = 12; // Logical pixels, all four corners.
 constexpr double kOutlineWidthPx = 1.0;
 
 constexpr render::Color kOutlineColor {0, 0, 0, 0.05f};
@@ -28,27 +28,47 @@ constexpr render::Color kDarkDockHighlightColor {1, 1, 1, 0.2f};
 constexpr float kDimOpacity = 0.15f;
 constexpr float kDarkDimOpacity = 0.25f;
 
-// In the Appearance service's index order.
-constexpr render::Color kAccentColors[] = {
-    {51 / 255.f, 133 / 255.f, 255 / 255.f, 1}, // Blue
-    {255 / 255.f, 92 / 255.f, 109 / 255.f, 1}, // Red
-    {53 / 255.f, 191 / 255.f, 86 / 255.f, 1}, // Green
-    {130 / 255.f, 102 / 255.f, 255 / 255.f, 1}, // Purple
-    {202 / 255.f, 100 / 255.f, 172 / 255.f, 1}, // Pink
-    {254 / 255.f, 160 / 255.f, 66 / 255.f, 1}, // Orange
-    {79 / 255.f, 89 / 255.f, 107 / 255.f, 1}, // Grey
+// In the Appearance service's index order, mirroring ui::accent::entries:
+// the accent's colour in the light and dark appearances and the ink that
+// reads on each. The decoration renderer works in floats of its own.
+struct AccentEntry
+{
+    render::Color light;
+    render::Color dark;
+    render::Color foregroundLight;
+    render::Color foregroundDark;
 };
+
+constexpr render::Color accentRgb(int r, int g, int b)
+{
+    return {r / 255.f, g / 255.f, b / 255.f, 1};
+}
+
+constexpr AccentEntry kAccents[] = {
+    {accentRgb(0x33, 0x85, 0xFF), accentRgb(0x33, 0x85, 0xFF), accentRgb(0xFF, 0xFF, 0xFF), accentRgb(0xFF, 0xFF, 0xFF)}, // Blue
+    {accentRgb(0xFF, 0x5C, 0x6D), accentRgb(0xFF, 0x5C, 0x6D), accentRgb(0xFF, 0xFF, 0xFF), accentRgb(0xFF, 0xFF, 0xFF)}, // Red
+    {accentRgb(0x35, 0xBF, 0x56), accentRgb(0x35, 0xBF, 0x56), accentRgb(0xFF, 0xFF, 0xFF), accentRgb(0xFF, 0xFF, 0xFF)}, // Green
+    {accentRgb(0x82, 0x66, 0xFF), accentRgb(0x82, 0x66, 0xFF), accentRgb(0xFF, 0xFF, 0xFF), accentRgb(0xFF, 0xFF, 0xFF)}, // Purple
+    {accentRgb(0xCA, 0x64, 0xAC), accentRgb(0xCA, 0x64, 0xAC), accentRgb(0xFF, 0xFF, 0xFF), accentRgb(0xFF, 0xFF, 0xFF)}, // Pink
+    {accentRgb(0xFE, 0xA0, 0x42), accentRgb(0xFE, 0xA0, 0x42), accentRgb(0xFF, 0xFF, 0xFF), accentRgb(0xFF, 0xFF, 0xFF)}, // Orange
+    {accentRgb(0x4F, 0x59, 0x6B), accentRgb(0x4F, 0x59, 0x6B), accentRgb(0xFF, 0xFF, 0xFF), accentRgb(0xFF, 0xFF, 0xFF)}, // Grey
+    // Titanium Silver: graphite in light, silver in dark with dark ink.
+    {accentRgb(0x50, 0x56, 0x5E), accentRgb(0xB8, 0xBE, 0xC7), accentRgb(0xFF, 0xFF, 0xFF), accentRgb(0x20, 0x23, 0x28)},
+};
+
+// The index of Titanium Silver, the default accent.
+constexpr int kSilverAccent = 7;
 
 constexpr float kSnapPreviewFillAlpha = 0x40 / 255.f;
 constexpr render::Color kSnapPreviewOutline {0, 0, 0, 0x14 / 255.f};
 constexpr render::Color kSnapPreviewHighlight {1, 1, 1, 0x28 / 255.f};
 constexpr render::Color kDarkSnapPreviewHighlight {1, 1, 1, 0x0F / 255.f};
 
-render::Color accentColor(int index)
+const AccentEntry& accentEntry(int index)
 {
-    if (index < 0 || index >= int(std::size(kAccentColors)))
-        index = 0;
-    return kAccentColors[index];
+    if (index < 0 || index >= int(std::size(kAccents)))
+        index = kSilverAccent;
+    return kAccents[index];
 }
 
 } // namespace
@@ -66,7 +86,8 @@ WindowVisualStyle::WindowVisualStyle(bool dark, int accentIndex)
     , snapPreviewOutline(kSnapPreviewOutline)
     , snapPreviewHighlight(dark ? kDarkSnapPreviewHighlight : kSnapPreviewHighlight)
 {
-    snapPreviewFill = accentColor(accentIndex);
+    // The accent follows the appearance: Silver lightens in the dark.
+    snapPreviewFill = dark ? accentEntry(accentIndex).dark : accentEntry(accentIndex).light;
     snapPreviewFill.a = kSnapPreviewFillAlpha;
 }
 

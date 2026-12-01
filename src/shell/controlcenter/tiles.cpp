@@ -171,10 +171,13 @@ void CardItem::hoverChanged()
 
 void CardItem::updateIcon()
 {
+    // A checked tile's plate is the accent, so its artwork takes the
+    // accent's readable ink; an unchecked one stays as the panel drew it.
+    const ui::Color ink = m_checked ? ui::Theme::current().highlightedText : kWhite;
     const bool white = panel::dark() || m_checked;
     if (!m_artwork.empty())
         m_svg->setFile(panel::artwork(m_artwork, white));
-    m_glyph->setColor(white ? kWhite : kLightArtwork);
+    m_glyph->setColor(white ? (m_checked ? ink : kWhite) : kLightArtwork);
 }
 
 void CardItem::layout()

@@ -13,7 +13,7 @@ namespace titanium::decoration {
 // Every tunable lives in window_visual_style.cpp, so changing one only relinks.
 struct WindowVisualStyle {
     // `accentIndex` is the Appearance service's AccentColor setting.
-    explicit WindowVisualStyle(bool dark = false, int accentIndex = 0);
+    explicit WindowVisualStyle(bool dark = false, int accentIndex = 7); // 7: Titanium Silver
 
     // Clamped so the corners never overlap on a small window.
     static int radiusFor(const base::Size &size);

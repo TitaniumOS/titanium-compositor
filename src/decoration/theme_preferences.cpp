@@ -6,6 +6,7 @@
 #include "core/main_loop.h"
 #include "core/preferences.h"
 #include "decoration/decoration_theme.h"
+#include "ui/theme.h"
 #include <filesystem>
 
 namespace titanium::decoration {
@@ -63,7 +64,7 @@ void ThemePreferences::reload()
     setContinuousCorners(m_settings.boolValue("Appearance/ContinuousCorners", true));
     setReduceTransparency(m_settings.boolValue("Appearance/ReduceTransparency", false));
     setColoredWindowControls(m_settings.boolValue("Appearance/ColoredWindowControls", false));
-    setAccentColor(int(m_settings.intValue("Appearance/AccentColor", 0)));
+    setAccentColor(int(m_settings.intValue("Appearance/AccentColor", ui::accent::silver)));
     setCaptionPointSize(m_settings.doubleValue("Appearance/FontSize", 9));
 }
 
